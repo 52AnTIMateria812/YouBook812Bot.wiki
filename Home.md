@@ -36,5 +36,6 @@ YouBook812Bot/
     ├── books.db       # База данных пользователей
     └── model.joblib   # Сохраненная модель
 ```
-
+## Релиз
+[v1.0.0](https://github.com/52AnTIMateria812/YouBook812Bot/tree/v1.0.0)
 

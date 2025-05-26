@@ -6,7 +6,7 @@
 4. [bot.py](bot.py)
 5. [model.py](model.py)
 6. [database.py](database.py)
-7. [data/load_books.py](data/load_books.py)
+7. [data/load_books.py](data load_books.py)
 8. [Библиотеки и зависимости](библиотеки-и-зависимости)
 
 ## Обзор проекта

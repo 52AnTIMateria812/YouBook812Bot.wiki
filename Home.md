@@ -37,6 +37,6 @@ YouBook812Bot/
     └── model.joblib   # Сохраненная модель
 ```
 ## Релиз
-[v1.0.0](https://github.com/52AnTIMateria812/YouBook812Bot/tree/v1.0.0)
-[Telegram-бот](https://t.me/YouBook812Bot)
+1. [v1.0.0](https://github.com/52AnTIMateria812/YouBook812Bot/tree/v1.0.0)
+2. [Telegram-бот](https://t.me/YouBook812Bot)
 
